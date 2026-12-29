@@ -39,6 +39,7 @@ process.argv.forEach((arg, index) => {
           break;
         case "-degree":
           degree = value;
+          console.log(`Degree set to ${degree}`);
           break;
       }
     }
@@ -68,7 +69,7 @@ if (!degree) {
 }
 
 // if degree is set to an unexpected value, quit out
-if (degree != "all" || degree != "usual") {
+if (degree != "all" && degree != "usual") {
   console.error(
     "Error: unexpected value provided for degree parameter, please try again.",
   );

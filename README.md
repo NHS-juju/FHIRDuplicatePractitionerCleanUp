@@ -47,18 +47,18 @@ If you pass in the flag `-safety` then the script will not make any changes but 
 ## Usage
 
 ```bash
-node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -professionalId C1234567 -token V2hhdCBhcmUgeW91IGxvb2tpbmcgYXQ/
+node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -professionalId C1234567 -degree usual -token V2hhdCBhcmUgeW91IGxvb2tpbmcgYXQ/
 ```
 
 Or with a nursing PIN:
 
 ```bash
-node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -professionalId 26A1234Z -token TmVyZA==
+node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -professionalId 26A1234Z -degree all -token TmVyZA==
 ```
 
 And with the safety on:
 ```bash
-node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -professionalId C7654321 -token QXJlIHlvdSBhIGNvcD8
+node src/duplicatePractitionerCleanUp.js -baseUrl https://path.to/fhir -safety -professionalId C7654321 -degree usual -token QXJlIHlvdSBhIGNvcD8 
 ```
 
 ## Notes
